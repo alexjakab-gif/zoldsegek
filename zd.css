@@ -1,0 +1,59 @@
+body{
+    background-image: url(./hatter.png);
+    background-repeat: no-repeat ;
+    background-position: center;
+    background-attachment: fixed;
+    color: #504033;
+    font-size: large;
+    margin-right: 250px;
+    margin-left: 250px;
+    line-height: 1.5;
+    font-family: Lucida Console, Monaco, monospace;
+}
+
+.keret{
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 15px;
+}
+
+h1{
+    text-decoration: underline;
+    font-size: xx-large;
+    text-align: center;
+}
+
+h2{
+    text-decoration: underline;
+    font-size: xx-large;
+    text-align: center;
+}
+
+p{
+    text-indent: 25px;
+}
+
+#emlek{
+    width: 180px;
+    float: left;
+    margin-right: 15px;
+    border: 15px solid #504033;
+    box-shadow: 3px 3px 3px #504033;
+    
+}
+
+.paprika{
+    height: 300px;
+    float: left;
+}
+
+ul{
+    list-style-image: url(dot.png);
+    font-style: italic;
+}
+
+hr{
+    width: 90%;
+    border: none;
+    border-top: 5px solid #504033;
+    box-shadow: 2px 2px 2px black;
+}
